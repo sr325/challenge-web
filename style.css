@@ -122,3 +122,42 @@ article.how { max-width: none; }
 
 /* Keeps the menu on one line on a phone. */
 @media (max-width: 480px) { nav { margin: 0 -9px; gap: 0; } nav a { padding: 10px 9px; font-size: 16px; } }
+
+/* The newer drawings: a title in the header, the split picture and the rows of a form. */
+.top { align-items: center; }
+.pagehead { margin: 0; font-weight: 600; font-size: 13px; }
+.hero { position: relative; display: flex; height: 130px; margin: 0 -14px; }
+.hero .half { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+.hero .half span { font-size: 54px; line-height: 60px; font-weight: 800; }
+.hero .half b { font-size: 10px; }
+.hero .me { background: #000; color: #fff; }
+.hero .them { background: #fff; color: #000; }
+.hero em { position: absolute; top: 45px; left: calc(50% - 20px); width: 40px; height: 40px; border-radius: 20px; background: var(--off); display: grid; place-items: center; font-weight: 800; }
+.hero .next { position: absolute; right: 10px; top: 52px; color: #000; font-size: 22px; font-weight: 700; }
+.codebar { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: -28px; position: relative; background: #000; color: #fff; border: 2px solid var(--card); border-radius: 24px; padding: 5px 5px 5px 14px; font-weight: 600; font-size: 9px; }
+.tap > .codebar { margin-top: 0; }
+.screen > .tap:has(.codebar) { margin-top: -28px; }
+.codebar b { flex: none; border-radius: 18px; padding: 7px 13px; font-size: 12px; background: #555; color: #ccc; }
+.codebar b.ready { background: #fff; color: #000; }
+.phone .form { padding: 0 12px; }
+.field, .cells > div { display: flex; flex-direction: column; padding: 8px 0; }
+.field span, .cells span { font-size: 11px; line-height: 14px; color: var(--quiet); }
+.field b, .cells b { font-weight: 600; font-size: 12px; }
+.form > * + * { border-top: 1px solid var(--line); }
+.cells { display: flex; }
+.cells > * { flex: 1; }
+.cells > * + * { border-left: 1px solid var(--line); padding-left: 10px; }
+.field.add { flex-direction: row; justify-content: space-between; align-items: center; }
+.field.add b { font-size: 18px; }
+.sheet .card { border: 1px solid var(--line); }
+.sheettop { display: flex; justify-content: space-between; align-items: center; }
+.sheettop span { width: 30px; height: 30px; border-radius: 15px; display: grid; place-items: center; }
+.sheettop span:first-child { background: var(--off); font-size: 18px; }
+.tap > .hero { margin: 0; border-radius: 12px; overflow: hidden; }
+.form .tap { outline-offset: -2px; }
+.screen > .tap:has(.codebar) { margin-top: -20px; position: relative; }
+.phone .form .tap { margin: 0 -6px; padding: 0 6px; }
+.cells > .tap > div { display: flex; flex-direction: column; padding: 8px 0; }
+.cells > .tap + div, .cells > div + .tap { padding-left: 10px; }
+.cells > div + .tap { margin-left: 0; }
+.tap > .field span, .tap > .cells span, .cells > .tap span { font-size: 11px; line-height: 14px; }
