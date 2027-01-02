@@ -161,3 +161,7 @@ article.how { max-width: none; }
 .cells > .tap + div, .cells > div + .tap { padding-left: 10px; }
 .cells > div + .tap { margin-left: 0; }
 .tap > .field span, .tap > .cells span, .cells > .tap span { font-size: 11px; line-height: 14px; }
+
+/* Screenshots from the app. */
+img.shot { display: block; width: 100%; height: auto; border-radius: 24px; border: 1px solid var(--line); background: #000; margin-bottom: 10px; }
+h3 { margin-top: 28px; }
